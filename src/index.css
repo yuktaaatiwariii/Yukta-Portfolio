@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+*{
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+}
+body {
+    overflow-x: hidden;
+    background:#766d83;
+     scroll-behavior: smooth; /* This hides the horizontal scrollbar */
+}
+
+
+@keyframes fadeGlow {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+    box-shadow: 0 0 8px #c79fed, 0 0 16px #b88ede;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.5);
+    box-shadow: 0 0 0px #b691d8, 0 0 0px #9d7abf;
+  }
+}
+
+.animate-fadeGlow {
+  animation: fadeGlow 2s forwards;
+}
+
+
+.grid-1 { height: 26vw; width: 26vw ;background-color: #776690;}
+.grid-2 { height: 13vw; width: 28vw; background-color: #1b2345;}
+.grid-3 { height: 12.5vw;width:28vw; background-color: #312b39;}
+.grid-4 { height: 13vw;width:20vw; background-color: #694993;}
+.grid-5 { height: 13vw;width:34.5vw; background-color: #6d558b;}
+
+
+.hover-animation {
+  @apply hover:-translate-y-1 duration-200;
+}
+
+.hero-3d-layout {
+    @apply  w-[100%]  min-h-[50vh] relative right-0 top-[-20%];
+  }
+
+  .autoDisplay{
+    animation: autoDisplayAnimation both;
+    animation-timeline: view(70% 5%);
+    
+    } 
+     @keyframes autoDisplayAnimation{
+    
+    from{
+     transform: translateY(200px) scale(0.3);
+    opacity: 0;
+    }
+    
+    to{
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+    } 
